@@ -1,0 +1,23 @@
+.root {
+    -app-bg: #f4f6fb;
+    -app-surface: #ffffff;
+    -app-surface-alt: #eef1f8;
+    -app-border: #dde2ee;
+    -app-text: #1f2937;
+    -app-muted: #6b7280;
+    -app-accent: #4f46e5;
+    -app-accent-soft: #e0e7ff;
+    -app-hero-1: #4f46e5;
+    -app-hero-2: #7c3aed;
+    -app-button-bg: #4f46e5;
+    -app-element: #c7d2fe;
+    -app-element-text: #1e1b4b;
+    -app-success: #16a34a;
+    -app-success-soft: #dcfce7;
+    -app-success-text: #166534;
+    -app-warning: #f59e0b;
+    -app-danger: #dc2626;
+    -app-danger-soft: #fee2e2;
+    -app-danger-text: #991b1b;
+    -app-pointer-alt: #b45309;
+}

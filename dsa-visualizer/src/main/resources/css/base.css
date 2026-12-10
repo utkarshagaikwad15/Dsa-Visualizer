@@ -1,0 +1,269 @@
+/* Structure and typography. Colors come from light-theme.css / dark-theme.css. */
+.root {
+    -fx-font-family: "Segoe UI", "System";
+    -fx-font-size: 14px;
+}
+.app-root { -fx-background-color: -app-bg; }
+
+.sidebar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 22 14 18 14;
+}
+.brand-title { -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: -app-text; }
+.brand-subtitle { -fx-font-size: 11px; -fx-text-fill: -app-muted; }
+.nav-section {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-muted;
+    -fx-padding: 16 0 4 10;
+}
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -app-muted;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 9 12 9 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.nav-button:hover, .nav-button-active {
+    -fx-background-color: -app-accent-soft;
+    -fx-text-fill: -app-accent;
+}
+.nav-button-active { -fx-font-weight: bold; }
+
+.top-bar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 14 24 14 24;
+}
+.page-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: -app-text; }
+.page-subtitle { -fx-font-size: 12px; -fx-text-fill: -app-muted; }
+
+.theme-toggle {
+    -fx-background-color: -app-surface-alt;
+    -fx-text-fill: -app-text;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+.theme-toggle:hover { -fx-background-color: -app-accent-soft; -fx-text-fill: -app-accent; }
+
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+
+.hero {
+    -fx-background-color: linear-gradient(to right, -app-hero-1, -app-hero-2);
+    -fx-background-radius: 16;
+    -fx-padding: 28;
+}
+.hero-title { -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: white; }
+.hero-text { -fx-font-size: 14px; -fx-text-fill: white; }
+
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: -app-text; }
+.card {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 14;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 14;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 12, 0, 0, 3);
+}
+.card-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: -app-text; }
+.card-text { -fx-font-size: 13px; -fx-text-fill: -app-muted; }
+.badge {
+    -fx-background-color: -app-accent-soft;
+    -fx-text-fill: -app-accent;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 3 10 3 10;
+}
+
+.empty-title { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: -app-text; }
+.empty-text { -fx-font-size: 13px; -fx-text-fill: -app-muted; -fx-text-alignment: center; }
+
+/* ---------- Phase 2: inputs, buttons, status ---------- */
+.text-field {
+    -fx-background-color: -app-surface-alt;
+    -fx-text-fill: -app-text;
+    -fx-prompt-text-fill: -app-muted;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+.text-field:focused { -fx-background-color: -app-surface-alt; -fx-border-color: -app-accent; }
+
+.action-button, .secondary-button, .danger-button {
+    -fx-background-radius: 8;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+.action-button { -fx-background-color: -app-button-bg; -fx-text-fill: white; }
+.secondary-button {
+    -fx-background-color: -app-surface-alt;
+    -fx-text-fill: -app-text;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 8;
+}
+.danger-button { -fx-background-color: -app-danger; -fx-text-fill: white; }
+.action-button:hover, .secondary-button:hover, .danger-button:hover { -fx-opacity: 0.85; }
+.action-button:pressed, .secondary-button:pressed, .danger-button:pressed { -fx-scale-x: 0.97; -fx-scale-y: 0.97; }
+
+.segment-button {
+    -fx-background-color: -app-surface-alt;
+    -fx-text-fill: -app-muted;
+    -fx-border-color: -app-border;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+.segment-left { -fx-background-radius: 8 0 0 8; -fx-border-radius: 8 0 0 8; }
+.segment-right { -fx-background-radius: 0 8 8 0; -fx-border-radius: 0 8 8 0; }
+.segment-button:selected {
+    -fx-background-color: -app-button-bg;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-color: -app-button-bg;
+}
+
+.status-label { -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 10 14 10 14; -fx-background-radius: 8; }
+.status-info { -fx-background-color: -app-accent-soft; -fx-text-fill: -app-accent; }
+.status-success { -fx-background-color: -app-success-soft; -fx-text-fill: -app-success-text; }
+.status-error { -fx-background-color: -app-danger-soft; -fx-text-fill: -app-danger-text; }
+.elements-line { -fx-font-family: "Consolas", "Monospaced"; -fx-font-size: 14px; -fx-text-fill: -app-text; }
+
+/* ---------- Phase 2: visualization ---------- */
+.viz-pane {
+    -fx-background-color: -app-bg;
+    -fx-background-radius: 14;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+}
+.ds-element {
+    -fx-background-color: -app-element;
+    -fx-text-fill: -app-element-text;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 0;
+    -fx-border-color: -app-accent;
+    -fx-border-width: 2;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+.ds-slot {
+    -fx-background-color: transparent;
+    -fx-border-color: -app-border;
+    -fx-border-width: 2;
+    -fx-border-style: dashed;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+.ds-node-value { -fx-background-radius: 8 0 0 8; -fx-border-radius: 8 0 0 8; }
+.ds-next-cell {
+    -fx-background-color: -app-surface-alt;
+    -fx-text-fill: -app-accent;
+    -fx-font-size: 16px;
+    -fx-border-color: -app-accent;
+    -fx-border-width: 2 2 2 0;
+    -fx-background-radius: 0 8 8 0;
+    -fx-border-radius: 0 8 8 0;
+}
+.ds-null {
+    -fx-background-color: transparent;
+    -fx-text-fill: -app-muted;
+    -fx-font-weight: bold;
+    -fx-border-color: -app-border;
+    -fx-border-width: 2;
+    -fx-border-style: dashed;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+.ds-element-new, .ds-element-found {
+    -fx-background-color: -app-success;
+    -fx-text-fill: white;
+    -fx-border-color: -app-success;
+}
+.ds-element-highlight, .ds-element-visiting {
+    -fx-background-color: -app-warning;
+    -fx-text-fill: #1f2937;
+    -fx-border-color: -app-warning;
+}
+.ds-element-removed {
+    -fx-background-color: -app-danger;
+    -fx-text-fill: white;
+    -fx-border-color: -app-danger;
+}
+.ds-container { -fx-fill: transparent; -fx-stroke: -app-border; -fx-stroke-width: 2; }
+.ds-pointer { -fx-text-fill: -app-accent; -fx-font-size: 12px; -fx-font-weight: bold; }
+.ds-pointer-alt { -fx-text-fill: -app-pointer-alt; -fx-font-size: 12px; -fx-font-weight: bold; }
+.ds-caption { -fx-text-fill: -app-muted; -fx-font-size: 11px; }
+.ds-caption-strong { -fx-text-fill: -app-text; -fx-font-size: 13px; -fx-font-weight: bold; }
+.ds-arrow { -fx-stroke: -app-muted; -fx-stroke-width: 2; -fx-fill: transparent; }
+.ds-arrow-head { -fx-fill: -app-muted; -fx-stroke: -app-muted; }
+
+/* ---------- Phases 3-5: algorithms ---------- */
+.segment-pill { -fx-background-radius: 18; -fx-border-radius: 18; }
+.bar { -fx-background-color: -app-accent; -fx-background-radius: 4 4 0 0; }
+.bar-sorted { -fx-background-color: #22c55e; }
+.bar-marker { -fx-background-color: #a855f7; }
+.bar-compare { -fx-background-color: #ef4444; }
+.bar-swap { -fx-background-color: #facc15; }
+.bar-dim { -fx-opacity: 0.3; }
+.bar-value { -fx-text-fill: -app-text; -fx-font-size: 11px; -fx-font-weight: bold; }
+.ds-element-dim { -fx-opacity: 0.3; }
+
+.code-line {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12.5px;
+    -fx-text-fill: -app-text;
+    -fx-padding: 4 8 4 8;
+    -fx-background-radius: 6;
+}
+.code-line-active { -fx-background-color: -app-warning; -fx-text-fill: #1f2937; -fx-font-weight: bold; }
+.learn-heading { -fx-text-fill: -app-accent; -fx-font-weight: bold; -fx-font-size: 13px; -fx-padding: 6 0 0 0; }
+.note-text { -fx-text-fill: -app-muted; -fx-font-size: 12px; -fx-font-style: italic; }
+
+.table-header {
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-text;
+    -fx-padding: 7 10 7 10;
+    -fx-background-color: -app-surface-alt;
+}
+.table-cell-text { -fx-text-fill: -app-text; -fx-padding: 7 10 7 10; -fx-font-size: 12.5px; }
+.table-cell-best {
+    -fx-text-fill: -app-success-text;
+    -fx-font-weight: bold;
+    -fx-padding: 7 10 7 10;
+    -fx-font-size: 12.5px;
+    -fx-background-color: -app-success-soft;
+}
+
+.slider .track { -fx-background-color: -app-border; -fx-background-radius: 4; }
+.slider .thumb { -fx-background-color: -app-accent; }
+
+/* ---------- Phases 6-7: tree ---------- */
+.ds-tree-node { -fx-background-radius: 20; -fx-border-radius: 20; }
+.ds-edge { -fx-stroke: -app-muted; -fx-stroke-width: 2; }
+.ds-element-visited {
+    -fx-background-color: -app-success-soft;
+    -fx-text-fill: -app-success-text;
+    -fx-border-color: -app-success;
+}
+
+/* ---------- Redesign: step cards and form fields ---------- */
+.step-badge {
+    -fx-background-color: -app-button-bg;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 13;
+}
+.card-subtitle { -fx-text-fill: -app-muted; -fx-font-size: 12px; }
+.field-label { -fx-text-fill: -app-text; -fx-font-size: 12px; -fx-font-weight: bold; }
